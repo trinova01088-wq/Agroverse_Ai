@@ -1,0 +1,37 @@
+{
+  "name": "AGROVERSE AI — One Platform. Every Farmer. Infinite Possibilities.",
+  "short_name": "AGROVERSE AI",
+  "description": "Smart Indian agriculture super app with Leaf Scanner, Crop Planner, Weather & Alerts, Smart Water Calculator, Verified Government Schemes, Direct Marketplace, and 24x7 Farming Assistant.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#065f46",
+  "theme_color": "#047857",
+  "lang": "en-IN",
+  "categories": [
+    "agriculture",
+    "utilities",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

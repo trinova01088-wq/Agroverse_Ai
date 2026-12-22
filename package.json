@@ -1,0 +1,17 @@
+{
+  "name": "agroverse-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AGROVERSE AI \u2014 One Platform. Every Farmer. Infinite Possibilities.",
+  "scripts": {
+    "prepare:web": "node -e \"const fs=require('fs'); fs.mkdirSync('www',{recursive:true}); ['index.html','manifest.json','sw.js','icon-192.png','icon-512.png','apple-touch-icon.png'].forEach(f=>{ if(fs.existsSync(f)) fs.copyFileSync(f,'www/'+f); });\"",
+    "cap:sync": "npm run prepare:web && npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
